@@ -1,0 +1,2 @@
+# Assignment-Retrieval-Augumented-Generation-RAG-System
+Project Description: This project implements a CPU-based Retrieval-Augmented Generation (RAG) system for answering queries using Sanskrit documents. The system ingests and preprocesses Sanskrit text, indexes it for efficient retrieval, and fetches relevant context based on user queries. The retrieved information is then provided to a lightweight.
